@@ -174,7 +174,7 @@ endif
 ifneq ($(wildcard $(FWDIR)/*.gz), )
 	@gzip -f tmp/*.bin
 endif
-	@install -Dvm 644 -t $(FWDIR) tmp/rtw*
+	@install -Dvm 644 -t $(FWDIR) tmp/*
 	@rm -rf tmp
 endif
 
